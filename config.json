@@ -1,0 +1,25 @@
+{
+  "Softwares": [
+    {
+      "Name": "Zalo PC",
+      "Version": "24.10.1",
+      "Category": "Nhắn tin",
+      "DownloadUrl": "https://zadn.vn",
+      "SilentArgs": "/S"
+    },
+    {
+      "Name": "UltraViewer",
+      "Version": "6.6",
+      "Category": "Điều khiển từ xa",
+      "DownloadUrl": "https://ultraviewer.net",
+      "SilentArgs": "/VERYSILENT"
+    }
+  ],
+  "PrinterFixes": [
+    {
+      "ErrorCode": "0x0000011b",
+      "Title": "Lỗi chia sẻ máy in qua mạng LAN (Win 10/11)",
+      "Command": "reg add \"HKLM\\System\\CurrentControlSet\\Control\\Print\" /v RpcAuthnLevelPrivacyEnabled /t REG_DWORD /d 0 /f"
+    }
+  ]
+}
