@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="3.2.0" encoding="UTF-8"?>
 <item>
-    <version>3.0.0.0</version>
-    <url>https://github.com/thuongit2025-pixel/MKIT-Pro-Config/releases/download/v3.0.0/MKIT_Pro_v3.0.zip</url>
-    <changelog>https://github.com/thuongit2025-pixel/MKIT-Pro-Config/releases/tag/v3.0.0</changelog>
+    <version>3.2.0.0</version>
+    <url>https://github.com/thuongit2025-pixel/MKIT-Pro-Config/releases/download/v3.2.0/MKIT_Pro_v3.2.zip</url>
+    <changelog>https://github.com/thuongit2025-pixel/MKIT-Pro-Config/releases/tag/v3.2.0</changelog>
     <mandatory>false</mandatory>
 </item>
